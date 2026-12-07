@@ -1,5 +1,9 @@
 # n-code
 
+Public copies of the agent skills I use, with wording that only makes sense
+against my own hosts, tools or preferences removed. Some skills I run privately
+are adapted from these; this repository holds the generally useful version.
+
 ## Skills
 
 - [`create-yoto-story`](skills/create-yoto-story/SKILL.md) creates independent Yoto story cards, with bundled GIF, cover, Fish/local speech, upload and playlist tools. Requires Python 3, Pillow, msgpack and ffmpeg; account operations use your own Yoto credentials.
@@ -24,7 +28,6 @@ These skills live in their own public repositories. Local versions may include a
 - [diagnosing-bugs](https://github.com/mattpocock/skills/tree/main/skills/engineering/diagnosing-bugs) — investigating bugs systematically.
 - [resolving-merge-conflicts](https://github.com/mattpocock/skills/tree/321658273cb1d20b76026717d027d505790106d4/skills/engineering/resolving-merge-conflicts) — resolving merge conflicts; linked to a historical revision because it was removed upstream.
 - [writing-for-agents](https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-for-agents) — writing instructions for agents.
-- [skill-shaper](https://github.com/overment/skills/tree/main/skills/skill-shaper) — creating and refining skills.
 
 ## Pstack provenance
 
